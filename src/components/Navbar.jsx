@@ -51,6 +51,17 @@ export const Navbar = () => {
         </motion.li>
       </motion.ul>
 
+      <a
+        className="cv-link"
+        href="/SOENG_PRAKBORMEY_CV.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View CV (PDF, opens in a new tab)"
+        onClick={() => setMenuOpen(false)}
+      >
+        View CV <span aria-hidden="true">↗</span>
+      </a>
+
       {/* Hamburger Button */}
       <div
         className={`menu-toggle ${menuOpen ? "open" : ""}`}

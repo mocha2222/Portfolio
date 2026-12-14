@@ -47,11 +47,7 @@ export const Hero = () => {
             Web Developer 
           </motion.h2>
           <motion.p className="hero-description" variants={fadeInUp}>
-             A third-year student pursuing a double degree in Computer 
-             Science at the Institute of Technology of Cambodia (ITC) 
-             and English Literature at the Institute of Foreign Languages (IFL). 
-             I am passionate about technology, software development, and effective
-              communication. I enjoy solving problems, building useful tools, and learning new concepts.
+             A fifth-year student pursuing a degree in Computer Science at the Institute of Technology of Cambodia (ITC) and a graduate with a Bachelor's degree in English for Professional Communication from the Institute of Foreign Languages (IFL). I am passionate about technology, software development, and effective communication. I enjoy solving problems, building useful tools, and learning new concepts.
           </motion.p>
 
           <motion.div className="cta-buttons" variants={staggerContainer}>
@@ -101,7 +97,7 @@ export const Hero = () => {
   role: "Web Developer",
   stack: {
     languages: ["JavaScript", "HTML", "CSS", "Java", "SQL"],
-    frameworks: ["Vue.js", "Spring Boot"],
+    frameworks: ["Vue.js", "Nest.js"],
   },
   skills: {
     languages: ["English", "Khmer"],

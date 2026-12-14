@@ -71,6 +71,7 @@ body {
 }
 
 .logo {
+  margin-right: auto;
   font-size: 1.6rem;
   font-weight: 700;
   color: var(--accent-color);
@@ -108,6 +109,23 @@ body {
 
 .nav-links li a:hover::after {
   width: 100%;
+}
+
+.cv-link {
+  margin-left: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--accent-color);
+  color: var(--card-bg);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.cv-link:hover,
+.cv-link:focus-visible {
+  background: white;
 }
 
 /* Hamburger */
@@ -272,9 +290,43 @@ body {
 }
 
 .project-image {
-  height: 240px;
-  background-size: cover;
-  background-position: center;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  grid-template: 100% / 100%;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-image[data-preview="dashboard"] {
+  background: #f8f8fa;
+}
+
+.project-image[data-preview="dashboard"] img {
+  object-fit: contain;
+  object-position: top;
+}
+
+.project-image[data-preview="document"] img {
+  object-position: center 9%;
+}
+
+.project-image[data-preview="mobile"] {
+  background: linear-gradient(120deg, #f6ead7, #d7b788);
+}
+
+.project-image[data-preview="mobile"] img {
+  /* The phone occupies the middle third of the screenshot. */
+  width: 162%;
+  max-width: none;
+  clip-path: inset(0 33.3%);
+  object-position: top;
 }
 
 .project-card h3 {
@@ -461,6 +513,11 @@ body {
 
   .nav-links.active {
     display: flex;
+  }
+
+  .cv-link {
+    margin: 0 1rem 0 0;
+    padding-inline: 0.75rem;
   }
 
   .menu-toggle {
